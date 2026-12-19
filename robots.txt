@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ungooddoognu-gif.github.io/chromeos-simulator/sitemap.xml
